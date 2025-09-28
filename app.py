@@ -11,7 +11,7 @@ app = FastAPI()
 origins = [
     "http://localhost:3000",
     "https://*.netlify.app",
-    "https://love-ai-agent.netlify.app",
+    "https://love-ai-bot.netlify.app",
     "https://love-ai-agent.onrender.com", 
 ]
     
